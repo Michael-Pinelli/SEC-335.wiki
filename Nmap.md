@@ -1,6 +1,6 @@
 # Helpful Nmap Commands
 * **Use sudo for nmap commands**
-* [nmap commands cheat sheet](https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/)
+* [Nmap commands cheat sheet](https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/)
 * Grabs IP addresses from the output
 ```
 grep -oE "\b([0-9]{1,3}\.){3}[0-9]{1,3}\b"
