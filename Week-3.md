@@ -1,5 +1,9 @@
 # 09/12/2021 - Week 3
 
+## Notes
+* Script parameter for Linux is $1, $2, etc...
+* Script parameter for Windows $args[0], $args[1], etc...
+
 ## Issues
 * Enable PowerShell scripting with this command: ```Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted```
 
