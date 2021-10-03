@@ -13,3 +13,8 @@
 
 ### New Machine
 * Use the following command to grab the file you want ```wget http://{ip-of-machine-with-file}:{port-used}/{filename-with-extension}```
+
+## Added to [Compile Exploit and Execute](https://github.com/Michael-Pinelli/SEC-335/wiki/Compile-Exploit-and-Execute)
+### Commands
+* Use the following command to compile the exploit into an executable file ```gcc {filename} -o cow -lpthread -lcrypt}```
+* Execute the exploit with ```./{filename}```
