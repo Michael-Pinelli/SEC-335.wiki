@@ -16,9 +16,14 @@
 
 ## Added to [Compile Exploit and Execute](https://github.com/Michael-Pinelli/SEC-335/wiki/Compile-Exploit-and-Execute)
 ### Commands
-* Use the following command to compile the exploit into an executable file ```gcc {filename} -o cow -lpthread -lcrypt}```
+* Use the following command to compile the exploit into an executable file ```gcc {filename} -o {exploit-name-of-choice} -lpthread -lcrypt}```
 * Execute the exploit with ```./{filename}```
 
 ## Added to [Hydra](https://github.com/Michael-Pinelli/SEC-335/wiki/Hydra)
 ### How to Use
 * To start a hydra brute force use ```hydra -l {user-login-name} -P {password-file} {ip-you-want-to-attack} -t {1-64} {method(ssh/http/etc)}```
+
+## Added to [Searchsploit](https://github.com/Michael-Pinelli/SEC-335/wiki/Searchsploit)
+### Commands
+* Search for an exploit Ex: ```searchsploit Linux Kernel 2.6```
+* Pull exploit file to your current directory with ```searchsploit -m {exploit-file-number}```
