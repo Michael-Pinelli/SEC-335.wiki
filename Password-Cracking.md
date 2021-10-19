@@ -16,5 +16,6 @@ $6$ is SHA-512
 
 # Hashcat
 * Hashcat only need the shadow file. Ex: ```hashcat -m 1800(SHA-512) -a 0 -o cracked.txt shadow.txt /usr/share/wordlists/rockyou.txt```
+
 *-o (output to a file)
 *-a (attack mode)
