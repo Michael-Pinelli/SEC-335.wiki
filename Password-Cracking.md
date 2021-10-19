@@ -1,1 +1,15 @@
-#
+# Tips
+* Linux hashing algorithm based on hash
+$1$ is MD5
+$2a$ is Blowfish
+$2y$ is Blowfish
+$5$ is SHA-256
+$6$ is SHA-512
+
+# Jack The Ripper
+## Unshadow
+* To combine the passwd and shadow files so JTR can read it use ```unshadow passwd.txt shadow.txt > hashed.txt```
+## Cracking Hashes Using JTR
+* Once you have the hashed.txt use ```john hashed.txt```
+* I used a different word list. To do this add ```-wordlist="wordlist directory"```
+* My command looked like ```john hashed.txt -wordlist="/usr/share/wordlists/rockyou.txt" ```
