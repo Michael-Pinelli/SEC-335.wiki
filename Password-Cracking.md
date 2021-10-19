@@ -1,12 +1,10 @@
 # Tips
 * Linux hashing algorithm based on hash
-***
-$1$ is MD5
-$2a$ is Blowfish
-$2y$ is Blowfish
-$5$ is SHA-256
-$6$ is SHA-512
-***
+* $1$ is MD5
+* $2a$ is Blowfish
+* $2y$ is Blowfish
+* $5$ is SHA-256
+* $6$ is SHA-512
 
 # Jack The Ripper
 ## Unshadow
