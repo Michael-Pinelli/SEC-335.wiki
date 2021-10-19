@@ -1,4 +1,9 @@
 # 10/10/21
+# Thoughts on Week
+* No real issues or trouble during lab
+* Hashing takes a bit of time. So make sure you give ample amount of time to do it.
+* I prefer Jack the Ripper over hashcat based on the ease of use
+
 # Added to [Password Cracking](https://github.com/Michael-Pinelli/SEC-335/wiki/Password-Cracking)
 ## Tips
 * Linux hashing algorithm based on hash
