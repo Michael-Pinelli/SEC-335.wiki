@@ -7,6 +7,7 @@
 ```umask 077```
 ```wg genkey | tee privatekey | wg pubkey > publickey```
 ## On Vyos 
+**ALWAYS REMEMBER TO COMMIT AND SAVE**
 * Generate keypair with ```generate wireguard default-keypair```
 * Configure with ```configure```
 * Set interfaces with ```set interfaces wireguard wg0 private-key default```
