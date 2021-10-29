@@ -12,5 +12,5 @@
 * Set interfaces with ```set interfaces wireguard wg0 private-key default```
 * Set address with ```set interfaces wireguard wg0 address ip_address/24```
 * Set peer with ```set interfaces wireguard wg0 peer namegoeshere allowed-ips 'allowed_ip_here'``` and ```set interfaces wireguard wg0 peer namegoeshere pubkey keygoeshere```
-
+* Set port with ```set interfaces wireguard wg0 port port_here```
 
