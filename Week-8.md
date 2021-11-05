@@ -1,5 +1,16 @@
 # 10/24/21
 
+# Reflections
+
+## Weevely 
+* Overall extremely simple program yet very useful
+* Nothing tripped me up
+
+## Reverse Shell
+* Very interesting and certainly useful
+* Powershell command seems not that useful considering windows defender picks up on it, however it is a good start
+* Nothing specifically gave me any trouble
+
 # Added to [Weevely](https://github.com/Michael-Pinelli/SEC-335/wiki/Weevely)
 ## Weevely
 
