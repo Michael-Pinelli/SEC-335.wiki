@@ -1,6 +1,6 @@
 # 10/31/2021
 
-#Added to [Exploiting Gloin](https://github.com/Michael-Pinelli/SEC-335/wiki/Exploiting-Gloin)
+# Added to [Exploiting Gloin](https://github.com/Michael-Pinelli/SEC-335/wiki/Exploiting-Gloin)
 ## Exploiting Gloin
 
 ### Target IP: 10.0.5.31
