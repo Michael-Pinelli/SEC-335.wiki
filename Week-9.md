@@ -23,3 +23,8 @@
 
 ### Mitigating vulnerabilities
 * A great way to mitigate something like this is to verify the inputs that are being put in. By verifying the input you can easily take the simple exploit that was used here and stop it from happening.
+
+# Reflection
+* Nothing exactly got me stuck
+* The hardest part was figuring out what link to use to get the admin password
+* Overall very fair lab considering everything we learned
